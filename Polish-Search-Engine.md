@@ -1,11 +1,11 @@
 Building an anonymous search engine for the Polish language requires several steps, including language processing, web crawling, indexing, query processing, and ensuring user privacy. Here's an outline of the process:
 
 Language Processing:
-a. Tokenization: Break down the text into words and sentences.
-b. Stopword removal: Remove common Polish words that don't add much value, like 'i', 'na', 'w', etc.
-c. Stemming/Lemmatization: Reduce words to their root form. For Polish, you can use libraries like Morfeusz, Polimorf or plStem.
-d. Part-of-speech tagging: Identify the grammatical role of each word using libraries like PoliMorf or Spejd.
-e. Named entity recognition: Extract entities like people, locations, and organizations using Polish NER libraries or training your own model with tools like SpaCy.
+* Tokenization: Break down the text into words and sentences.
+* Stopword removal: Remove common Polish words that don't add much value, like 'i', 'na', 'w', etc.
+* Stemming/Lemmatization: Reduce words to their root form. For Polish, you can use libraries like Morfeusz, Polimorf or plStem.
+* Part-of-speech tagging: Identify the grammatical role of each word using libraries like PoliMorf or Spejd.
+* Named entity recognition: Extract entities like people, locations, and organizations using Polish NER libraries or training your own model with tools like SpaCy.
 
 Web Crawling:
 a. Use a web crawler like Scrapy or Beautiful Soup to extract Polish websites and their content.
